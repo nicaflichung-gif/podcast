@@ -1,0 +1,6 @@
+{
+  "name": "CaktoCast #23 — Diarização & Revisão",
+  "description": "Transcrição diarizada, mapa mental colaborativo, análise de expertises e glossário técnico da entrevista com Dan (Wave) no CaktoCast #23.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
